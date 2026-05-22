@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One Line Draw</title>
+  <meta name="description" content="One Line Draw is a relaxing offline line puzzle. Trace every segment once across 50 progressively challenging levels.">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fff4b8;
+      --panel: #fffdf2;
+      --ink: #2a241e;
+      --muted: #7a6d55;
+      --line: #81735b;
+      --accent: #f46f2f;
+      --blue: #68a5d8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .hero {
+      min-height: 92vh;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(260px, 420px);
+      gap: clamp(28px, 5vw, 72px);
+      align-items: center;
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 52px 0 42px;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(3rem, 9vw, 6.75rem);
+      line-height: 0.96;
+      letter-spacing: 0;
+    }
+
+    .hero p {
+      max-width: 560px;
+      margin: 24px 0 0;
+      font-size: clamp(1.1rem, 2.4vw, 1.55rem);
+      color: var(--muted);
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .badge {
+      border: 3px solid var(--ink);
+      border-radius: 8px;
+      background: var(--panel);
+      padding: 8px 12px;
+      font-weight: 800;
+    }
+
+    .phone {
+      width: min(100%, 360px);
+      justify-self: center;
+      border: 6px solid var(--ink);
+      border-radius: 28px;
+      overflow: hidden;
+      background: var(--panel);
+      box-shadow: 0 18px 0 rgba(42, 36, 30, 0.14);
+    }
+
+    .phone img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    main {
+      background: var(--panel);
+      border-top: 4px solid rgba(42, 36, 30, 0.12);
+    }
+
+    .section {
+      width: min(1040px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 60px 0;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .feature {
+      min-height: 150px;
+      border: 4px solid var(--ink);
+      border-radius: 8px;
+      padding: 22px;
+      background: #fff8d2;
+    }
+
+    .feature h3 {
+      margin: 0 0 8px;
+      font-size: 1.3rem;
+    }
+
+    .feature p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .screens {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .screens img {
+      width: 100%;
+      border: 4px solid var(--ink);
+      border-radius: 8px;
+      background: var(--paper);
+    }
+
+    footer {
+      border-top: 4px solid rgba(42, 36, 30, 0.12);
+      padding: 28px 20px 40px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    footer a {
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    @media (max-width: 820px) {
+      .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      .features,
+      .screens {
+        grid-template-columns: 1fr;
+      }
+
+      .phone {
+        width: min(82vw, 320px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div>
+      <h1>One Line Draw</h1>
+      <p>Trace every segment once. Read the shape, choose a starting dot, and solve each clean little line puzzle in one continuous path.</p>
+      <div class="badges" aria-label="Game highlights">
+        <span class="badge">50 Levels</span>
+        <span class="badge">Offline</span>
+        <span class="badge">No Tracking</span>
+      </div>
+    </div>
+    <div class="phone" aria-label="One Line Draw gameplay screenshot">
+      <img src="appstore_screenshots/iphone_6_9_portrait_1320x2868/01.png" alt="A One Line Draw puzzle level with connected dots and a hint button">
+    </div>
+  </section>
+
+  <main>
+    <section class="section">
+      <h2>A calm puzzle with one simple rule.</h2>
+      <p>Draw across every line exactly once. The early boards teach the rhythm quickly, while later levels add crossings, longer paths, and tighter decisions.</p>
+      <div class="features">
+        <article class="feature">
+          <h3>One-touch play</h3>
+          <p>Drag from dot to dot with clear feedback for every valid line.</p>
+        </article>
+        <article class="feature">
+          <h3>Helpful tools</h3>
+          <p>Use undo, restart, and numbered-node hints when a puzzle needs another angle.</p>
+        </article>
+        <article class="feature">
+          <h3>Private by design</h3>
+          <p>No accounts, no ads, no tracking, and no internet connection required.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Screenshots</h2>
+      <div class="screens">
+        <img src="appstore_screenshots/iphone_6_9_portrait_1320x2868/01.png" alt="One Line Draw level seven screenshot">
+        <img src="appstore_screenshots/iphone_6_9_portrait_1320x2868/02.png" alt="One Line Draw level eight screenshot">
+        <img src="appstore_screenshots/iphone_6_9_portrait_1320x2868/03.png" alt="One Line Draw level two screenshot">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Copyright © 2026 DataEye. All rights reserved. <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
